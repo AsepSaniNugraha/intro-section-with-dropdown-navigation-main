@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="title" content="challenge project frontend mentor">
+  <meta name="description" content="creating intro section with dropdown menu">
+  <link rel="stylesheet" href="index.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Frontend Mentor | Intro section with dropdown navigation</title>
+</head>
+<body>
+  <header class="header" data-header>
+    <div class="container">
+      <a href="#" class="logo">
+        <img src="./images/logo.svg" width="84" height="27" alt="logo" class="logo-image">
+      </a>
+      <nav class="navbar" data-navbar>
+        <button class="close-icon" data-nav-toggler>
+          <img src="./images/icon-close-menu.svg"  aria-label="close menu" alt="close menu" class="close-img">
+        </button>
+        <ul class="nav-list">
+          <li class="main-menu">
+            <a class="menu" data-menu>
+              Feature
+              <figure class="arrow-wrapper">
+                <img src="./images/icon-arrow-down.svg" class="arrow-down" alt="arrow down" data-arrow>
+                <img src="./images/icon-arrow-up.svg" class="arrow-up" alt="arrow up" data-arrow>
+              </figure>
+            </a>
+            <ul class="sub-menu" data-sub-menu>
+              <li>
+                <a href="#" class="nav-link" data-nav-link>
+                  <img src="./images/icon-todo.svg" alt="todo list icon">
+                  Todo List
+                </a>
+              </li>
+              <li>
+                <a href="#" class="nav-link" data-nav-link>
+                  <img src="./images/icon-calendar.svg" alt="calendar icon">
+                  Calendar
+                </a>
+              </li>
+              <li>
+                <a href="#" class="nav-link" data-nav-link>
+                  <img src="./images/icon-reminders.svg" alt="reminders icon">
+                  Reminders
+                </a>
+              </li>
+              <li>
+                <a href="#" class="nav-link" data-nav-link>
+                  <img src="./images/icon-planning.svg" alt="reminders icon">
+                  Planning
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="main-menu">
+            <a class="menu" data-menu>
+              Company
+              <figure class="arrow-wrapper">
+                <img src="./images/icon-arrow-down.svg" class="arrow-down" alt="arrow down" data-arrow>
+                <img src="./images/icon-arrow-up.svg" class="arrow-up" alt="arrow up" data-arrow>
+              </figure>
+            </a>
+            <ul class="sub-menu" data-sub-menu>
+              <li>
+                <a href="#" class="nav-link" data-nav-link>History</a>
+              </li>
+              <li>
+                <a href="#" class="nav-link" data-nav-link>Our Team</a>
+              </li>
+              <li>
+                <a href="#" class="nav-link" data-nav-link>Blog</a>
+              </li>
+            </ul>
+          </li>
+          <li class="main-menu">
+            <a href="#" class="menu" data-nav-link>Careers</a>
+          </li>
+          <li class="main-menu">
+            <a href="#" class="menu" data-nav-link>About</a>
+          </li>
+        </ul>
+        <div class="header-action">
+          <button class="btn btn-primary">
+            Login
+          </button>
+          <button class="btn btn-secondary">
+            Register
+          </button>
+        </div>
+      </nav>
+      <button class="open-icon" data-nav-toggler>
+        <img src="./images/icon-menu.svg"  aria-label="open menu" alt="open menu" class="close-img">
+      </button>
+    </div>
+  </header>
+  <div class="overlay" data-overlay data-nav-toggler></div>
+  <main>
+    <article>
+      <section class="section hero">
+        <div class="container">
+          <div class="hero-image">
+            <img src="./images/image-hero-mobile.png" class="img-cover img-mobile" alt="hero image">
+            <img src="./images/image-hero-desktop.png" class="img-cover img-desktop" alt="hero image">
+          </div>
+          <div class="hero-fragment">
+            <div class="hero-content">
+              <h1 class="hero-title">Make remote work</h1>
+              <p class="hero-text">Get your team in sync, no matter your location. Streamline processes, create team rituals, and watch productivity soar.</p>
+              <button class="btn btn-third">Learn more</button>
+            </div>
+            <div class="hero-brand">
+              <figure class="img-box">
+                <img src="./images/client-databiz.svg" class="img-cover" alt="databiz">
+              </figure>
+              <figure class="img-box">
+                <img src="./images/client-audiophile.svg" class="img-cover" alt="audiophile">
+              </figure>
+              <figure class="img-box">
+                <img src="./images/client-meet.svg" class="img-cover" alt="meet">
+              </figure>
+              <figure class="img-box">
+                <img src="./images/client-maker.svg" class="img-cover" alt="maker">
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+  <script src="index.js"></script>
+</body>
+</html>
